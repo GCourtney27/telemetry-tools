@@ -16,6 +16,6 @@ for i in $(seq 1 1000); do
 	else			status=OK
 	fi
 
-	ts=$(date -u -d"2026-12-01 00:00 UTC + $i minutes" +%Y-%M-%dT%H:%SZ)
+	ts=$(date -u -d"2026-12-01 00:00 UTC + $i minutes" +%Y-%m-%dT%H:%M:%SZ)
 	echo "$ts stand=$stand sensor=$sensor value=$value status=$status"
 done
